@@ -1,0 +1,1 @@
+There are intents for a Powerrent SUpport server in the future after offical release, and if it gets enough clones.
