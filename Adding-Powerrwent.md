@@ -1,4 +1,4 @@
-# Adding Powerrent
+## Copy-Pasta
 Open command prompt and past the below.
 ```cli
 cd powercord/src/powercord/plugins
